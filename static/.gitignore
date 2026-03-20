@@ -1,0 +1,8 @@
+__pycashe__/
+*.pyc
+.venv/
+venv/
+.env
+.Ds_Store
+.idea
+.vscode/
